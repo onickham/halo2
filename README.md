@@ -1,10 +1,10 @@
-# Yobikake | あなたの呼びかけからはじめよう
+# OishiiSakeSuisen
 
-「Yobikake」は、SNSを使ってワンクリックで誰もが呼びかけを発信できるサービスです。
+「OishiiSakeSuisen」は、SNSを使ってワンクリックで誰もが呼びかけを発信できるサービスです。
 
 ![Image](https://i.imgur.com/JpQ98yz.png)
 
-https://yobikake.com/
+https://OishiiSakeSuisen.com/
 
 ## 実行方法
 
