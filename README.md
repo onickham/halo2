@@ -1,4 +1,4 @@
-# ml
+# omardsooky
 
 「OishiiSakeSuisen」は、SNSを使ってワンクリックで誰もが呼びかけを発信できるサービスです。
 
